@@ -105,17 +105,6 @@ Technologies Used
 • Java
 • Eclipse IDE
 
-Future Enhancements
-• File Handling
-• Multithreading
-• JDBC Connectivity
-• Java Streams API
-• Lambda Expressions
-• Generics
-• Design Patterns
-• Networking
-• JavaFX/Swing GUI Applications
-
 Author
 
 Aparajithaa T
